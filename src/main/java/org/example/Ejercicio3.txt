@@ -1,0 +1,24 @@
+
+a)
+@param, @return
+Porque hay parametros y un valor de retorno.
+
+b)
+@throws IllegalArgumentException
+El metodo puede lanzar una excepcion.
+
+c)
+@since 2.0
+Indica la version en la que aparecio.
+
+d)
+@deprecated
+Marca un metodo viejo.
+
+e)
+@see o {@link ...}
+Para hacer referencia a otro metodo.
+
+f)
+@author, @version
+Para indicar el autor y la version.

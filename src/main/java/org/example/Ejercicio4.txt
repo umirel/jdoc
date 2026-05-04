@@ -1,0 +1,9 @@
+1. Sí, el README explica claramente qué es jsoup y para qué sirve. Desde el inicio deja claro que es una librería para trabajar con HTML y XML, y la explicación es fácil de entender.
+
+2. Sí, incluye ejemplos prácticos de uso, como cómo cargar una página o extraer datos. Esto ayuda bastante a entender cómo funciona en la práctica.
+
+3. Sí, la documentación API está bien organizada y es fácil encontrar la información. Las clases y métodos están estructurados de forma clara.
+
+4. Sí, los nombres son bastante intuitivos y describen bien lo que hacen, lo que facilita entender el código.
+
+5. Sí, la documentación está pensada para desarrolladores, con ejemplos y explicaciones prácticas enfocadas en el uso real de la librería.
